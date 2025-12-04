@@ -1,0 +1,165 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #f9fafb;
+  color: #1e293b;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 3rem;
+  background: linear-gradient(90deg, #004aad, #2563eb);
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  margin: 0;
+}
+
+.navbar-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: color 1s ease;
+}
+
+.navbar-links a:hover {
+  color: #fde047;
+}
+
+/* HERO SECTION */
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 3rem 5rem;
+  background: #f9fbff;
+  transition: background 0.5s ease;
+}
+
+.hero-content {
+  max-width: 550px;
+}
+
+.hero-content h1 {
+  font-size: 2.4rem;
+  color: #004aad;
+}
+
+.hero-content p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+.hero-img {
+  width: 500px;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.hero-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* IMPORTANCE SECTION */
+.importance-section {
+  padding: 3rem 5rem;
+  background: #fffdfa;
+  transition: background 0.5s ease;
+}
+
+.importance-section h2 {
+  color: #004aad;
+  margin-bottom: 1rem;
+}
+
+.importance-section p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+.importance-section ul {
+  margin-top: 1.5rem;
+  line-height: 1.8;
+}
+
+.importance-section li {
+  margin-bottom: 0.8rem;
+}
+
+/* HOW IT WORKS SECTION */
+.how-section {
+  background: #eef2ff;
+  padding: 3rem 5rem;
+  transition: background 0.5s ease;
+}
+
+.how-section h2 {
+  color: #004aad;
+  margin-bottom: 1rem;
+}
+
+.how-section p {
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.step-card {
+  background: white;
+  border-radius: 15px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.step-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.step-card h3 {
+  color: #2563eb;
+  margin-bottom: 0.5rem;
+}
+
+/* CREATOR FOOTER */
+.creator-footer {
+  background: linear-gradient(90deg, #004aad, #2563eb);
+  color: white;
+  text-align: center;
+  padding: 2rem;
+}
+
+.creator-footer a {
+  color: #fde047;
+  text-decoration: n
+}
